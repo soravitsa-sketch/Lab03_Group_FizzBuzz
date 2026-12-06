@@ -23,7 +23,7 @@ class FizzTest {
     }
 
     @ParameterizedTest
-    @ValueSource(ints = {1, 2, 4, 5, 9, 10})
+    @ValueSource(ints = {1, 2, 4, 5, 8, 10})
     void isMatch_shouldReturnFalse_whenNotDivisibleBy3(int number) {
         assertFalse(fizz.isMatch(number));
     }

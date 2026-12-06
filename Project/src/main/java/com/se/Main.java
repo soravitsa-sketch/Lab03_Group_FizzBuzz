@@ -1,13 +1,11 @@
 package com.se;
 
-/**
- * Hello world!
- *
- */
-public class Main 
-{
-    public static void main( String[] args )
-    {
-        System.out.println( "Hello World!" );
+import java.util.List;
+
+public class Main {
+    public static void main(String[] args) {
+        FizzBuzzEngine engine = new FizzBuzzEngine(
+                List.of(new FizzBuzz(), new Fizz(), new Buzz()));
+        engine.run(100);
     }
 }

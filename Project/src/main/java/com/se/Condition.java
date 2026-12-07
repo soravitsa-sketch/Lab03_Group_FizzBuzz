@@ -1,8 +1,8 @@
 package com.se;
 
-public abstract class Condition {
+public interface Condition {
 
-    public abstract boolean isMatch(int number);
+    boolean isMatch(int number);
 
-    public abstract String convert();
+    String convert();
 }

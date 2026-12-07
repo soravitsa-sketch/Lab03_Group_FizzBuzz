@@ -1,6 +1,6 @@
 package com.se;
 
-public class Fizz extends Condition {
+public class Fizz implements Condition {
 
     @Override
     public boolean isMatch(int number) {

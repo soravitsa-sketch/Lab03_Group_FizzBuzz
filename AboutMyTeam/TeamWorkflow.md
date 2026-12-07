@@ -5,13 +5,6 @@
 | `673380294-1` | นายสรวิชญ์ ศาสนสุพินธุ์ | `Soravit_2941` | JUnit `Fizz` (ผลคูณของ 3) `Buzz` (ผลคูณของ 5) และ `FizzBuzz` (ผลคูณของ 3 และ 5)|
 | `673380300-2` | นายเมธัส มณีวิจิตร  | `Methus_3002` | Code `Fizz` (ผลคูณของ 3) `Buzz` (ผลคูณของ 5) และ `FizzBuzz` (ผลคูณของ 3 และ 5) |
 
-# Class Diagram
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./images/classDiagram.svg">
-  <img alt="Architecture Diagram" src="./images/classDiagram.svg">
-</picture>
-
 # โครงสร้างโปรเจกต์
 
 ```text
@@ -65,6 +58,15 @@
 | B8 | new FizzBuzzEngine(List.of(new FizzBuzz(), new Fizz())).run(15) | "1 2 Fizz ... Fizz 13 14 FizzBuzz" |
 | B9 | new FizzBuzzEngine(List.of(new FizzBuzz(), new Buzz())).run(15) | "1 2 3 4 Buzz ... Buzz 11 12 13 14 FizzBuzz" |
 | B10 | new FizzBuzzEngine(List.of(new FizzBuzz(), new Fizz(), new Buzz())).run(15) | "1 2 Fizz 4 Buzz ... Buzz 11 Fizz 13 14 FizzBuzz" |
+
+# Coder Plan
+
+## Class Diagram
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/classDiagram.svg">
+  <img alt="Architecture Diagram" src="./images/classDiagram.svg">
+</picture>
 
 # Refactor Plan
 
